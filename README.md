@@ -27,12 +27,12 @@ Website Availability Checker
 
 #### POST /checkLink
 ```bash
-curl -L 'localhost:8080/checkLink' \
+curl -L 'localhost:8080/checkLinks' \
 -H 'Content-Type: application/json' \
 -d '{
     "links": [
         "gg.c",
-        "yandex,ru"
+        "yandex.ru"
     ]
 }'
 ```
